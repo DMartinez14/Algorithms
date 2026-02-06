@@ -1,0 +1,2 @@
+Max coins:0
+Path:Invalid input

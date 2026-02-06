@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/epicenterstaff/Downloads/hw6_starting_code/hw6_1_in_cpp/output/main_hw6_1'
+relocations:     []
+...

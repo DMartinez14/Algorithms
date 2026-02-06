@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/epicenterstaff/Downloads/hw2_starting_code/hw2_2_in_cpp/output/main'
+relocations:     []
+...

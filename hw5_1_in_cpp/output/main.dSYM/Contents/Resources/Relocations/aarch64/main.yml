@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/epicenterstaff/Downloads/hw5_starting_code/hw5_1_in_cpp/output/main'
+relocations:     []
+...

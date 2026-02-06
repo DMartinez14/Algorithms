@@ -1,0 +1,20 @@
+4
+Alice
+Bob
+Chris
+David
+12
+Alice Bob
+Alice Chris
+Alice David
+Bob Alice
+Bob David
+Bob Chris
+David Alice
+David Bob
+David Chris
+Chris Alice
+Chris Bob
+Chris David
+David
+1
